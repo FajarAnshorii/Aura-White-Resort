@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservation - Aura White</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar glass" style="background: rgba(255, 255, 255, 0.95); box-shadow: 0 4px 20px rgba(0,0,0,0.05); padding: 1rem 5%;">
+      <div class="logo">Aura <span>White</span></div>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/rooms.html">Rooms</a></li>
+        <li><a href="/amenities.html">Amenities</a></li>
+      </ul>
+      <button class="btn-outline" onclick="history.back()">Cancel</button>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+      <div class="booking-container fade-up">
+        <h1 style="text-align: center; margin-bottom: 3rem;">Inquire / Book Session</h1>
+        
+        <div class="booking-grid" id="inquire-container">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Aura White Resort. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/inquire.js"></script>
+  </body>
+</html>

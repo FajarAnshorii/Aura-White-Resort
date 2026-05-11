@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Confirmed - Aura White</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body style="background-color: var(--color-white); display: flex; flex-direction: column; min-height: 100vh;">
+    <!-- Navbar -->
+    <nav class="navbar glass" style="background: rgba(255, 255, 255, 0.95); box-shadow: 0 4px 20px rgba(0,0,0,0.05); padding: 1rem 5%;">
+      <div class="logo">Aura <span>White</span></div>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/rooms.html">Rooms</a></li>
+      </ul>
+    </nav>
+
+    <!-- Success Section -->
+    <section class="success-section fade-up" style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 10rem 5% 5rem;">
+      <div class="success-icon" style="font-size: 5rem; color: #10b981; margin-bottom: 1rem;">
+        ✓
+      </div>
+      <h1 style="font-size: 3rem; margin-bottom: 1rem;">Booking Confirmed!</h1>
+      <p style="font-size: 1.2rem; color: var(--color-text-muted); max-width: 600px; margin-bottom: 2rem;" id="success-desc">
+        Thank you for choosing Aura White Resort. We have received your request and sent the details to your email. Our concierge will be in touch shortly if further confirmation is needed.
+      </p>
+      
+      <div class="booking-ref glass" style="padding: 1.5rem 3rem; border-radius: 12px; margin-bottom: 3rem;">
+        <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: var(--color-text-muted);">Booking Reference</span>
+        <h2 id="ref-number" style="font-size: 2rem; letter-spacing: 3px; color: var(--color-dark); margin-top: 0.5rem;">------</h2>
+      </div>
+
+      <a href="/" class="btn-primary" style="max-width: 250px;">Return to Home</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Aura White Resort. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const params = new URLSearchParams(window.location.search);
+        const ref = params.get('ref') || 'AW-2026-X';
+        document.getElementById('ref-number').textContent = ref;
+      });
+    </script>
+  </body>
+</html>
